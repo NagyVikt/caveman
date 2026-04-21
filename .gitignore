@@ -13,6 +13,8 @@ evals/snapshots/*.png
 .omx/
 .omc/
 scripts/*
+scripts/agent-branch-start.sh
+scripts/agent-file-locks.py
 .githooks
 oh-my-codex/
 .codex/skills/gitguardex/SKILL.md
